@@ -1,10 +1,10 @@
-# 📦 Product Inventory Management System
+# Product Inventory Management System
 
 A full-stack product inventory management system built with **Spring Boot**, **PostgreSQL**, and **React.js**, containerized with **Docker**.
 
 ---
 
-## 🏗️ Tech Stack
+## Tech Stack
 
 | Layer | Technology |
 |-------|------------|
@@ -20,7 +20,7 @@ A full-stack product inventory management system built with **Spring Boot**, **P
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 - [Docker](https://www.docker.com/) & Docker Compose installed
@@ -48,7 +48,7 @@ Password: admin123
 
 ---
 
-## 🔐 Authentication & Roles
+## Authentication & Roles
 
 | Role | Permissions |
 |------|-------------|
@@ -62,7 +62,7 @@ Password: admin123
 
 ---
 
-## 📡 API Endpoints
+## API Endpoints
 
 ### Auth — `/api/v1/auth`
 
@@ -94,7 +94,7 @@ Password: admin123
 
 ---
 
-## 🗄️ Database Schema
+## Database Schema
 
 ```sql
 -- Users table
@@ -125,7 +125,7 @@ CREATE TABLE products (
 
 ---
 
-## 🖥️ Frontend Pages
+## Frontend Pages
 
 | Route | Access | Description |
 |-------|--------|-------------|
@@ -136,7 +136,7 @@ CREATE TABLE products (
 
 ---
 
-## 🔒 Security Practices
+## Security Practices
 
 - Passwords hashed using **BCrypt**
 - JWT stored in **localStorage**, attached via Axios interceptors
@@ -149,7 +149,7 @@ CREATE TABLE products (
 
 ---
 
-## 📈 Scalability Notes
+## Scalability Notes
 
 ### Current Architecture
 The system is built as a **modular monolith** with clear separation of concerns (Controller → Service → Repository), making it straightforward to extract microservices when needed.
@@ -175,7 +175,7 @@ Docker Compose is used for local development. For production, this maps directly
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 inventory-app/
@@ -207,7 +207,7 @@ inventory-app/
 
 ---
 
-## 🛠️ Local Development (without Docker)
+## Local Development (without Docker)
 
 ### Backend
 ```bash
